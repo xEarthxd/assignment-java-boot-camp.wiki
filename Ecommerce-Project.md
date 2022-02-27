@@ -21,13 +21,14 @@ This project is part of 'assignment-java-bootcamp' which goal is to create an Ec
 ![Shopping Flow Database (6)](https://user-images.githubusercontent.com/32646624/155883712-e5634a48-b158-42c7-9cb6-42f1ad89b579.png)
 
 ### Cart Flows
-#### Add item to cart
-![Shopping Flow (1)](https://user-images.githubusercontent.com/32646624/155883494-f74047cb-b9bf-4f16-a0c4-1607d0220bea.png)
+- #### Add item to cart
+  ![Shopping Flow (1)](https://user-images.githubusercontent.com/32646624/155883494-f74047cb-b9bf-4f16-a0c4-1607d0220bea.png)
 
-#### View item from cart
+- #### View item from cart
+  ![Shopping Flow (3)](https://user-images.githubusercontent.com/32646624/155883957-1686d3d0-948b-4c4f-987c-edfeba415321.png)
 
-#### Checkout cart
-![Shopping Flow (2)](https://user-images.githubusercontent.com/32646624/155883586-ba886822-c0b6-4032-9bb3-912f15d208a9.png)
+- #### Checkout cart
+  ![Shopping Flow (2)](https://user-images.githubusercontent.com/32646624/155883586-ba886822-c0b6-4032-9bb3-912f15d208a9.png)
 
 
 ### Order Flows
