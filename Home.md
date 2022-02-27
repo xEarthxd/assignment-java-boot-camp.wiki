@@ -19,6 +19,7 @@ This project is part of 'assignment-java-bootcamp' which goal is to create an Ec
 ## Project Resources
 - API Specification (Link)
 - Database Schema
+- Kanban Board
 
 ## Application's Flows
 
