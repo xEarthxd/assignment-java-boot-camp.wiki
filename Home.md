@@ -21,7 +21,7 @@ This project is part of 'assignment-java-bootcamp' which goal is to create an Ec
 - Database Schema
 - Kanban Board
 
-## Application's Flows
+## Application Flows
 
 ### Product Flows
 ![Shopping Flow Database (6)](https://user-images.githubusercontent.com/32646624/155883712-e5634a48-b158-42c7-9cb6-42f1ad89b579.png)
