@@ -1,4 +1,7 @@
-## Description
+## Table of Content
+[WIP]
+
+## Project Description
 This project is part of 'assignment-java-bootcamp' which goal is to create an Ecommerce Backend APIs from user's requirements.
 
 ## Project's Features
@@ -15,3 +18,11 @@ This project is part of 'assignment-java-bootcamp' which goal is to create an Ec
 ### Order related features
 1. User can make payment on his/her order.
 2. User can view payment summary after payment is done.
+
+## Application's Flows
+### Product Flows
+
+### Cart Flows
+
+### Order Flows
+[WIP]
