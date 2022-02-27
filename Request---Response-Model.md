@@ -1,4 +1,4 @@
-### ProductResponse
+## ProductResponse
 ```
 {
     "id": Integer,
@@ -8,7 +8,7 @@
 }
 ```
 
-### ListOfProductsResponse
+## ListOfProductsResponse
 ```
 [
   {
@@ -29,7 +29,7 @@
 ]
 ```
 
-### AddItemRequest
+## AddItemRequest
 - Request Headers:
   - `Content-Type: application/json`
 - Request body:
@@ -40,12 +40,13 @@
       "quantity": 1
   }
   ```
-### ViewCartRequest
+
+## ViewCartRequest
 - Request Headers:
   - `Content-Type: application/json`
   - `user-id: {id}`
 
-### ViewCartResponse
+## ViewCartResponse
 - Response body:
 ```
 {
