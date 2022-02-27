@@ -1,6 +1,3 @@
-## Table of Content
-[WIP]
-
 ## Project Description
 This project is part of 'assignment-java-bootcamp' which goal is to create an Ecommerce Backend APIs from user's requirements.
 
