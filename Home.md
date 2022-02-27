@@ -24,7 +24,7 @@ This project is part of 'assignment-java-bootcamp' which goal is to create an Ec
 ## Application Flows
 
 ### Product Flows
-![Shopping Flow Database (6)](https://user-images.githubusercontent.com/32646624/155883712-e5634a48-b158-42c7-9cb6-42f1ad89b579.png)
+![Shopping Flow Database (7)](https://user-images.githubusercontent.com/32646624/155888857-331a32a7-2878-4def-9c44-5183393a6b20.png)
 
 ### Cart Flows
 - #### Add item to cart
