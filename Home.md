@@ -38,4 +38,4 @@ This project is part of 'assignment-java-bootcamp' which goal is to create an Ec
 
 
 ### Order Flows
-[WIP]
+- Available on Phase 2 !!
