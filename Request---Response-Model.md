@@ -7,9 +7,9 @@
     "price": Float,
     "description": String
   },
+
   ...
-  ...
-  ...
+
   {
      "id": Integer,
      "name": String,
