@@ -18,9 +18,17 @@ This project is part of 'assignment-java-bootcamp' which goal is to create an Ec
 
 ## Application's Flows
 ### Product Flows
-![Shopping Flow Database (5)](https://user-images.githubusercontent.com/32646624/155883085-4925f413-6d2d-4b27-b046-2047f4e8837a.png)
+![Shopping Flow Database (6)](https://user-images.githubusercontent.com/32646624/155883712-e5634a48-b158-42c7-9cb6-42f1ad89b579.png)
 
 ### Cart Flows
+#### Add item to cart
+![Shopping Flow (1)](https://user-images.githubusercontent.com/32646624/155883494-f74047cb-b9bf-4f16-a0c4-1607d0220bea.png)
+
+#### View item from cart
+
+#### Checkout cart
+![Shopping Flow (2)](https://user-images.githubusercontent.com/32646624/155883586-ba886822-c0b6-4032-9bb3-912f15d208a9.png)
+
 
 ### Order Flows
 [WIP]
