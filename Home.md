@@ -16,8 +16,11 @@ This project is part of 'assignment-java-bootcamp' which goal is to create an Ec
 1. User can make payment on his/her order.
 2. User can view payment summary after payment is done.
 
+## Project Resources
+- API Specification (Link)
+- Database Schema
+
 ## Application's Flows
-### API Specification (Link)
 
 ### Product Flows
 ![Shopping Flow Database (6)](https://user-images.githubusercontent.com/32646624/155883712-e5634a48-b158-42c7-9cb6-42f1ad89b579.png)
