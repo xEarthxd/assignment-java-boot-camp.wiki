@@ -5,6 +5,7 @@
 | GET   | `/api/products/{id}` | Search product by productId |  - | [ProductResponse](#ProductResponse)
 | POST   | `/api/cart/add-item` | Add item to cart |  [AddItemRequest](#AddItemRequest) |
 | GET   | `/api/cart/view-items` | View item in cart <br /> Ps. Required Headers: `user-id: {id}` <br />  (can use `{id}`=1) | [ViewCartRequest](#ViewCartRequest) | [ViewCartResponse](#ViewCartResponse)
+| GET   | `/api/cart/checkout` | Checkout cart <br /> Ps. Required Headers: `user-id: {id}` <br />  (can use `{id}`=1) | [CheckoutRequest](#ViewCartRequest) | [CheckoutResponse](#CheckoutResponse)
 
 
 
@@ -81,5 +82,18 @@
             "description": "Slim-fitting style, light weight & soft fabric for breathable and comfortable wearing. And Solid stitched shirts with round neck made for durability and a great fit for casual fashion wear and diehard baseball fans."
         }
     ]
+}
+```
+
+## CheckoutRequest
+- Request Headers:
+  - `user-id: 1`
+
+## CheckoutResponse
+```
+{
+    "userId": 1,
+    "orderId": 1,
+    "message": "Successfully checked out"
 }
 ```
