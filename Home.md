@@ -10,7 +10,7 @@ This project is part of 'assignment-java-bootcamp' which goal is to create an Ec
 #### Cart related features
 1. **[Done]** User can add a product to their cart. [Issue#6](https://github.com/xEarthxd/assignment-java-boot-camp/issues/6)
 2. **[Done]** User can view items inside their cart. [Issue#8](https://github.com/xEarthxd/assignment-java-boot-camp/issues/8)
-3. User should be able to checkout their cart to proceed his/her order. [Issue#10](https://github.com/xEarthxd/assignment-java-boot-camp/issues/10)
+3. **[Done]** User should be able to checkout their cart to proceed his/her order. [Issue#10](https://github.com/xEarthxd/assignment-java-boot-camp/issues/10)
 
 #### Order related features
 1. User should be able to view order after checkout.
