@@ -13,8 +13,9 @@ This project is part of 'assignment-java-bootcamp' which goal is to create an Ec
 3. User should be able to checkout their cart to proceed his/her order.
 
 #### Order related features
-1. User can make payment on his/her order.
-2. User can view payment summary after payment is done.
+1. User should be able to view order after checkout.
+2. User can make payment on his/her order.
+3. User can view payment summary after payment is done.
 
 ## Project Resources
 - ### [API Specifications](https://github.com/xEarthxd/assignment-java-boot-camp/wiki/API-Specification)
