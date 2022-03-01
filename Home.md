@@ -41,4 +41,9 @@ This project is part of 'assignment-java-bootcamp' which goal is to create an Ec
 ### Order Flows
 - #### View order items
   ![Shopping Flow (4)](https://user-images.githubusercontent.com/32646624/156216203-389bb8f6-9416-4549-adea-aec31299d06b.png)
- 
+
+- #### Pay
+  Coming Soon !!
+
+- #### Order Summary
+  Coming Soon !! 
