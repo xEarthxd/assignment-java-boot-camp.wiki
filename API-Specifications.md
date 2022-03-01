@@ -1,3 +1,5 @@
+## API Specifications
+
 | Method | Url | Description | Sample Valid Request Body | Sample Valid Response Body | 
 | ------ | --- | ---------- | --------------------------- | --------------------------- |
 | GET   | `/api/products` | Return all products | - | [ListOfProductsResponse](#ListOfProductsResponse)
