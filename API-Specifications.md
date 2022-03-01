@@ -11,9 +11,9 @@
 | GET   | `/api/order/view-items` | View order items <br /> Ps. Required Headers: <br /> - `user-id: {id}` (can use `id`=1) <br /> - `order-id: {id}` (get from `orderId` in `/api/cart/checkout` endpoint) | [ViewOrderRequest](#ViewOrderRequest) | [ViewOrderResponse](#ViewOrderResponse)
 
 
+## API Models
 
-
-## ProductResponse
+- ### ProductResponse
 ```
 {
     "id": 1,
@@ -23,7 +23,7 @@
 }
 ```
 
-## ListOfProductsResponse
+- ### ListOfProductsResponse
 ```
 [
 	  {
@@ -53,7 +53,7 @@
 ]
 ```
 
-## AddItemRequest
+- ### AddItemRequest
 - Request Headers:
   - `Content-Type: application/json`
 - Request body:
@@ -65,12 +65,12 @@
   }
   ```
 
-## ViewCartRequest
+- ### ViewCartRequest
 - Request Headers:
   - `Content-Type: application/json`
   - `user-id: 1`
 
-## ViewCartResponse
+- ### ViewCartResponse
 - Response body:
 ```
 {
@@ -88,11 +88,11 @@
 }
 ```
 
-## CheckoutRequest
+- ### CheckoutRequest
 - Request Headers:
   - `user-id: 1`
 
-## CheckoutResponse
+- ### CheckoutResponse
 ```
 {
     "userId": 1,
@@ -101,12 +101,12 @@
 }
 ```
 
-## ViewOrderRequest
+- ### ViewOrderRequest
 - Request Headers:
   - `user-id: 1`
   - `order-id: 1` -> get from `orderId` in `/api/cart/checkout` endpoint
 
-## ViewOrderResponse
+- ### ViewOrderResponse
 ```
 {
     "userId": 1,
