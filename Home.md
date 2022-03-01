@@ -31,7 +31,7 @@ This project is part of 'assignment-java-bootcamp' which goal is to create an Ec
 - #### Add item to cart
   ![Shopping Flow (1)](https://user-images.githubusercontent.com/32646624/155883494-f74047cb-b9bf-4f16-a0c4-1607d0220bea.png)
 
-- #### View item from cart
+- #### View items from cart
   ![Shopping Flow (3)](https://user-images.githubusercontent.com/32646624/155883957-1686d3d0-948b-4c4f-987c-edfeba415321.png)
 
 - #### Checkout cart
@@ -39,4 +39,6 @@ This project is part of 'assignment-java-bootcamp' which goal is to create an Ec
 
 
 ### Order Flows
-- Available on Phase 2 !!
+- #### View order items
+  ![Shopping Flow (4)](https://user-images.githubusercontent.com/32646624/156216203-389bb8f6-9416-4549-adea-aec31299d06b.png)
+ 
