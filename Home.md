@@ -18,7 +18,7 @@ This project is part of 'assignment-java-bootcamp' which goal is to create an Ec
 3. User can view payment summary after payment is done.
 
 ## Project Resources
-- ### [API Specifications](https://github.com/xEarthxd/assignment-java-boot-camp/wiki/API-Specification)
+- ### [API Specifications](https://github.com/xEarthxd/assignment-java-boot-camp/wiki/API-Specifications)
 - ### [Database Schema](https://github.com/xEarthxd/assignment-java-boot-camp/wiki/Database-Schema)
 - ### [Kanban Board](https://github.com/xEarthxd/assignment-java-boot-camp/projects/1)
 
