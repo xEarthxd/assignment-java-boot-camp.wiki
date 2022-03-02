@@ -144,6 +144,6 @@
   		"cvv": "849",
   		"exp": "23/10"
   	},
-  	"amount": 165.94
+  	"amount": 165.94 // Get from ViewOrderResponse
   }
   ```
