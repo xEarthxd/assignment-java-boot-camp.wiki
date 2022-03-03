@@ -47,4 +47,5 @@ This project is part of 'assignment-java-bootcamp' which goal is to create an Ec
 
 
 - #### Order Summary
-  Coming Soon !! 
+  ![Shopping Flow (6)](https://user-images.githubusercontent.com/32646624/156541562-9fc9d914-c065-4790-87d6-f66d9a91fc24.png)
+ 
