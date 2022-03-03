@@ -15,7 +15,7 @@ This project is part of 'assignment-java-bootcamp' which goal is to create an Ec
 #### Order related features
 1. **[Done]** User should be able to view order after checkout. [Issue#14](https://github.com/xEarthxd/assignment-java-boot-camp/issues/14)
 2. **[Done]** User can make payment on his/her order. [Issue#12](https://github.com/xEarthxd/assignment-java-boot-camp/issues/12)
-3. User can view payment summary after payment is done.
+3. User can view payment summary after payment is done. [Issue#13](https://github.com/xEarthxd/assignment-java-boot-camp/issues/13)
 
 ## Project Resources
 - ### [API Specifications](https://github.com/xEarthxd/assignment-java-boot-camp/wiki/API-Specifications)
