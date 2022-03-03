@@ -24,7 +24,7 @@
       "description": "Your perfect pack for everyday use and walks in the forest. Stash your laptop (up to 15 inches) in the padded sleeve, your everyday"
   }
   ```
-
+---
 - ### ListOfProductsResponse
   ```
   [
@@ -54,7 +54,7 @@
       }
   ]
   ```
-
+---
 - ### AddItemRequest
   - Request Headers:
     - `Content-Type: application/json`
@@ -66,7 +66,7 @@
         "quantity": 1
     }
     ```
-
+---
 - ### ViewCartRequest
   - Request Headers:
     - `Content-Type: application/json`
@@ -89,7 +89,7 @@
       ]
   }
   ```
-
+---
 - ### CheckoutRequest
   - Request Headers:
     - `user-id: 1`
@@ -102,7 +102,7 @@
       "message": "Successfully checked out"
   }
   ```
-
+---
 - ### ViewOrderRequest
   - Request Headers:
     - `user-id: 1`
@@ -132,7 +132,7 @@
       "amount": 165.94
   }
   ```
-
+---
 - ### PayOrderRequest
   ```
   {	
@@ -148,7 +148,7 @@
   	"amount": 165.94 // Get from ViewOrderResponse
   }
   ```
-
+---
 - ### OrderSummaryRequest
   - Request Headers:
     - `user-id: 1`
