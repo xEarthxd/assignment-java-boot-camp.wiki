@@ -10,6 +10,7 @@
 | GET   | `/api/cart/checkout` | Checkout cart <br /> Ps. Required Headers: `user-id: {id}` <br />  (can use `{id}`=1) | [CheckoutRequest](#CheckoutRequest) | [CheckoutResponse](#CheckoutResponse)
 | GET   | `/api/order/view-items` | View order items <br /> Ps. Required Headers: <br /> - `user-id: {id}` (can use `id`=1) <br /> - `order-id: {id}` (get from `orderId` in `/api/cart/checkout` endpoint) | [ViewOrderRequest](#ViewOrderRequest) | [ViewOrderResponse](#ViewOrderResponse)
 | POST   | `/api/order/pay` | Pay for order | [PayOrderRequest](#PayOrderRequest) | -
+| GET   | `/api/order/summary` | View order items <br /> Ps. Required Headers: <br /> - `user-id: {id}` (can use `id`=1) <br /> - `order-id: {id}` (get from `orderId` in `/api/cart/checkout` endpoint) | [OrderSummaryRequest](#OrderSummaryRequest) | [OrderSummaryResponse](#OrderSummaryResponse)
 
 
 ## API Models
@@ -145,5 +146,36 @@
   		"exp": "23/10"
   	},
   	"amount": 165.94 // Get from ViewOrderResponse
+  }
+  ```
+
+- ### OrderSummaryRequest
+  - Request Headers:
+    - `user-id: 1`
+    - `order-id: 1`
+
+- ### OrderSummaryResponse
+  ```
+  {
+    "invoiceNo": "INV-001",
+    "name": "John Mayer",
+    "shippingAddress": "142/34-5  Bang Phueng, Pra Pradaeng, Samutprakarn, Thailand 10130",
+    "transactionDate": "2022-03-03 17:04:32.592",
+    "amount": 165.94,
+    "count": 2,
+    "items": [
+        {
+            "productId": 1,
+            "name": "Fjallraven - Foldsack No. 1 Backpack, Fits 15 Laptops",
+            "price": 109.95,
+            "description": "Your perfect pack for everyday use and walks in the forest. Stash your laptop (up to 15 inches) in the padded sleeve, your everyday"
+        },
+        {
+            "productId": 3,
+            "name": "Mens Cotton Jacket",
+            "price": 55.99,
+            "description": "great outerwear jackets for Spring/Autumn/Winter, suitable for many occasions, such as working, hiking, camping, mountain/rock climbing, cycling, traveling or other outdoors."
+        }
+    ]
   }
   ```
